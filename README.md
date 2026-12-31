@@ -1,2 +1,3 @@
 # Unsupervised-ml-codes
-Alogorithms and evaluations of Unsupervised machine learning
+
+Algorithms and evaluations of Unsupervised Machine Learning.
